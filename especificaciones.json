@@ -1,0 +1,1542 @@
+[
+    {
+        "codigo": "CC944118",
+        "nombre": "African Ambar",
+        "archivo": "especificaciones/CC944118.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC829918",
+        "nombre": "Almahue AQ",
+        "archivo": "especificaciones/CC829918.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2682844",
+        "nombre": "Amber Sandalwood",
+        "archivo": "especificaciones/G2682844.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G8378844",
+        "nombre": "Amber Sandalwood C400",
+        "archivo": "especificaciones/G8378844.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC978418",
+        "nombre": "Americanino II AQ270 2017",
+        "archivo": "especificaciones/CC978418.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G1096619",
+        "nombre": "Anacapri",
+        "archivo": "especificaciones/G1096619.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "AC372118",
+        "nombre": "Apple Cinnamon",
+        "archivo": "especificaciones/AC372118.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "T1649318",
+        "nombre": "Atton AQ550",
+        "archivo": "especificaciones/T1649318.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2630744",
+        "nombre": "Baby Algodon Air",
+        "archivo": "especificaciones/G2630744.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G2375644",
+        "nombre": "Bali C400",
+        "archivo": "especificaciones/G2375644.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC873618",
+        "nombre": "Bamboo AQ270",
+        "archivo": "especificaciones/CC873618.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC357818",
+        "nombre": "Bananas Q",
+        "archivo": "especificaciones/CC357818.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC995818",
+        "nombre": "Barfly",
+        "archivo": "especificaciones/CC995818.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C1052518",
+        "nombre": "Bauhaus Wood New AQ",
+        "archivo": "especificaciones/C1052518.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC683318",
+        "nombre": "BB II",
+        "archivo": "especificaciones/CC683318.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC585218",
+        "nombre": "Bergamont Orange Draco",
+        "archivo": "especificaciones/CC585218.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "12 meses"
+    },
+    {
+        "codigo": "G6420244",
+        "nombre": "Bergamota Cashmeran",
+        "archivo": "especificaciones/G6420244.pdf",
+        "densidad": "0,980 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G6409044",
+        "nombre": "Black Tea Fig",
+        "archivo": "especificaciones/G6409044.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC312218",
+        "nombre": "Blossom II",
+        "archivo": "especificaciones/CC312218.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G8495244",
+        "nombre": "Blu Leggera",
+        "archivo": "especificaciones/G8495244.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G3379744",
+        "nombre": "Blue Cedar",
+        "archivo": "especificaciones/G3379744.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G9501855",
+        "nombre": "Blue Coast",
+        "archivo": "especificaciones/G9501855.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "P1270218",
+        "nombre": "Blue Wood AQ270",
+        "archivo": "especificaciones/P1270218.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "Z3082218",
+        "nombre": "Bomb AQ270",
+        "archivo": "especificaciones/Z3082218.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G3369644",
+        "nombre": "Bosque Ámbar",
+        "archivo": "especificaciones/G3369644.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC346818",
+        "nombre": "Boutique Noir",
+        "archivo": "especificaciones/CC346818.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC317318",
+        "nombre": "Café Biscotti",
+        "archivo": "especificaciones/CC317318.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC729318",
+        "nombre": "Café de Grano",
+        "archivo": "especificaciones/CC729318.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC471318",
+        "nombre": "California Hollister Q",
+        "archivo": "especificaciones/CC471318.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C7497318",
+        "nombre": "Capuccino Vainilla AQ570",
+        "archivo": "especificaciones/C7497318.pdf",
+        "densidad": "1,000 - 1,040 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC364018",
+        "nombre": "Caribbean",
+        "archivo": "especificaciones/CC364018.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC207118",
+        "nombre": "Cassis Royale",
+        "archivo": "especificaciones/CC207118.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC809818",
+        "nombre": "Cedro Bergamota",
+        "archivo": "especificaciones/CC809818.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC481818",
+        "nombre": "Cedro Plus",
+        "archivo": "especificaciones/AC481818.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "Z4797318",
+        "nombre": "Champagne Toast Air",
+        "archivo": "especificaciones/Z4797318.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC319118",
+        "nombre": "Chocolate",
+        "archivo": "especificaciones/CC319118.pdf",
+        "densidad": "1,110 - 1,150 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G7567744",
+        "nombre": "Chocolate Brownie & Maní",
+        "archivo": "especificaciones/G7567744.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G7860344",
+        "nombre": "Chocolate y Galleta II AQ270",
+        "archivo": "especificaciones/G7860344.pdf",
+        "densidad": "0,900 - 0,920 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC733018",
+        "nombre": "Christmas Tree",
+        "archivo": "especificaciones/CC733018.pdf",
+        "densidad": "0,860 - 0,900 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC701118",
+        "nombre": "Cinnamon Buns Plus",
+        "archivo": "especificaciones/CC701118.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C4896618",
+        "nombre": "Cinnamon Gingerbread AQ270",
+        "archivo": "especificaciones/C4896618.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G0147844",
+        "nombre": "Cipres Francés C400",
+        "archivo": "especificaciones/G0147844.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2952744",
+        "nombre": "Citronella Pomelo",
+        "archivo": "especificaciones/G2952744.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "Z1768718",
+        "nombre": "Citrus Blossom AQ270",
+        "archivo": "especificaciones/Z1768718.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC397218",
+        "nombre": "Citrus High AQ",
+        "archivo": "especificaciones/CC397218.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G7833444",
+        "nombre": "Citrus High AQ UTK",
+        "archivo": "especificaciones/G7833444.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C1077818",
+        "nombre": "Citrus Wood",
+        "archivo": "especificaciones/C1077818.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G1500044",
+        "nombre": "CK For Her Plus AQ550",
+        "archivo": "especificaciones/G1500044.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC871618",
+        "nombre": "Coco Lima AQ270",
+        "archivo": "especificaciones/CC871618.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC409518",
+        "nombre": "Coco Plus",
+        "archivo": "especificaciones/CC409518.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC392918",
+        "nombre": "Coconut Mango",
+        "archivo": "especificaciones/CC392918.pdf",
+        "densidad": "1,034 - 1,074 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G5028818",
+        "nombre": "Coconut Mist",
+        "archivo": "especificaciones/G5028818.pdf",
+        "densidad": "0,990 - 1,030 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "Z3984418",
+        "nombre": "Collette",
+        "archivo": "especificaciones/Z3984418.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC486018",
+        "nombre": "Cologne",
+        "archivo": "especificaciones/CC486018.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G9346644",
+        "nombre": "Constant Wood",
+        "archivo": "especificaciones/G9346644.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC427618",
+        "nombre": "Cotton Candy",
+        "archivo": "especificaciones/CC427618.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC157718",
+        "nombre": "Cucumber Mint",
+        "archivo": "especificaciones/CC157718.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G5412544",
+        "nombre": "Cítricos & Albahaca",
+        "archivo": "especificaciones/G5412544.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C5448718",
+        "nombre": "Dream AQ270",
+        "archivo": "especificaciones/C5448718.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC634718",
+        "nombre": "Dulce Nuez",
+        "archivo": "especificaciones/AC634718.pdf",
+        "densidad": "1,030 - 1,070 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC447918",
+        "nombre": "Egg Nog",
+        "archivo": "especificaciones/AC447918.pdf",
+        "densidad": "1,020 - 1,060 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G6941944",
+        "nombre": "Energize Air CR",
+        "archivo": "especificaciones/G6941944.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC172118",
+        "nombre": "Enhanced Apple",
+        "archivo": "especificaciones/CC172118.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC962318",
+        "nombre": "Entre Lagos AQ270 2017",
+        "archivo": "especificaciones/CC962318.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "Z6183718",
+        "nombre": "Eucaliptus AQ570",
+        "archivo": "especificaciones/Z6183718.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC105818",
+        "nombre": "Fig (Grueso)",
+        "archivo": "especificaciones/CC105818.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G5106744",
+        "nombre": "Fig C400 Light",
+        "archivo": "especificaciones/G5106744.pdf",
+        "densidad": "0,840 - 0,880 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC118118",
+        "nombre": "Frangipani",
+        "archivo": "especificaciones/CC118118.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC394118",
+        "nombre": "Fresh Clean AQ",
+        "archivo": "especificaciones/CC394118.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC174118",
+        "nombre": "Fresh Cotton II",
+        "archivo": "especificaciones/CC174118.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C5718518",
+        "nombre": "Fresh Linen AQ550 2017",
+        "archivo": "especificaciones/C5718518.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC423918",
+        "nombre": "Frutos Del Bosque",
+        "archivo": "especificaciones/AC423918.pdf",
+        "densidad": "1,010 - 1,050 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G7594944",
+        "nombre": "Fuego",
+        "archivo": "especificaciones/G7594944.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC877118",
+        "nombre": "Fusion Pomegranate AQ270",
+        "archivo": "especificaciones/CC877118.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC487918",
+        "nombre": "Ghio",
+        "archivo": "especificaciones/CC487918.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC754018",
+        "nombre": "Granola Berry",
+        "archivo": "especificaciones/CC754018.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC698818",
+        "nombre": "Green Escape",
+        "archivo": "especificaciones/CC698818.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G6972644",
+        "nombre": "Green Tea and Eucaliptus",
+        "archivo": "especificaciones/G6972644.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC582018",
+        "nombre": "Green Tea Draco",
+        "archivo": "especificaciones/CC582018.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC398018",
+        "nombre": "Green Tea Grueso",
+        "archivo": "especificaciones/CC398018.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC177818",
+        "nombre": "Green Tea Lemon",
+        "archivo": "especificaciones/CC177818.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G5978844",
+        "nombre": "Green Vitality UTK Air",
+        "archivo": "especificaciones/G5978844.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC648218",
+        "nombre": "Grilled Beef",
+        "archivo": "especificaciones/AC648218.pdf",
+        "densidad": "1,020 - 1,060 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC273118",
+        "nombre": "Guavacucumber",
+        "archivo": "especificaciones/CC273118.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C4688418",
+        "nombre": "Happy Elixir AQ270 2017",
+        "archivo": "especificaciones/C4688418.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "12 meses"
+    },
+    {
+        "codigo": "CC174318",
+        "nombre": "Happy Time II",
+        "archivo": "especificaciones/CC174318.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G7674544",
+        "nombre": "Higo y Cedro",
+        "archivo": "especificaciones/G7674544.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC283418",
+        "nombre": "Holiday",
+        "archivo": "especificaciones/CC283418.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC408818",
+        "nombre": "Honey Suckley Jazmin AQ",
+        "archivo": "especificaciones/CC408818.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G1219144",
+        "nombre": "Hudson Dreams",
+        "archivo": "especificaciones/G1219144.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "AC438218",
+        "nombre": "Ice Ginger Bread II",
+        "archivo": "especificaciones/AC438218.pdf",
+        "densidad": "1,010 - 1,050 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G7799144",
+        "nombre": "Ipanema C400",
+        "archivo": "especificaciones/G7799144.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "R8166018",
+        "nombre": "Ipanema II",
+        "archivo": "especificaciones/R8166018.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC384718",
+        "nombre": "Island Colada Q",
+        "archivo": "especificaciones/CC384718.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC473018",
+        "nombre": "Jake Hollister Q",
+        "archivo": "especificaciones/CC473018.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "R8550318",
+        "nombre": "Juicy Nectarine II",
+        "archivo": "especificaciones/R8550318.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC885218",
+        "nombre": "Juicy Peach AQ270",
+        "archivo": "especificaciones/CC885218.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC879618",
+        "nombre": "Karen Millen II AQ270",
+        "archivo": "especificaciones/CC879618.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC966418",
+        "nombre": "Lavander AQ270 2017",
+        "archivo": "especificaciones/CC966418.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2131744",
+        "nombre": "Law",
+        "archivo": "especificaciones/G2131744.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G0931944",
+        "nombre": "Le Meridien AQ550",
+        "archivo": "especificaciones/G0931944.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC434518",
+        "nombre": "Leather Lux AQ",
+        "archivo": "especificaciones/CC434518.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2972955",
+        "nombre": "Leathery Shadow",
+        "archivo": "especificaciones/G2972955.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC405218",
+        "nombre": "Lemon Basil",
+        "archivo": "especificaciones/CC405218.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "P3992418",
+        "nombre": "Lemon Magnolia",
+        "archivo": "especificaciones/P3992418.pdf",
+        "densidad": "0,990 - 1,030 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "Y1406118",
+        "nombre": "Lemoncello y Pomelo AQ550",
+        "archivo": "especificaciones/Y1406118.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "12 meses"
+    },
+    {
+        "codigo": "CC431018",
+        "nombre": "Lemongrass Ginger AQ",
+        "archivo": "especificaciones/CC431018.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G9488344",
+        "nombre": "Lemonroom",
+        "archivo": "especificaciones/G9488344.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC185518",
+        "nombre": "Limon Verbena",
+        "archivo": "especificaciones/CC185518.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G9019344",
+        "nombre": "Limon Verbena Ultra Mask",
+        "archivo": "especificaciones/G9019344.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC422118",
+        "nombre": "Linen Breeze",
+        "archivo": "especificaciones/CC422118.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC167418",
+        "nombre": "Lottus Flower",
+        "archivo": "especificaciones/CC167418.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC971318",
+        "nombre": "Luisa AQ550 2017",
+        "archivo": "especificaciones/CC971318.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G3603344",
+        "nombre": "Maderas Cálidas",
+        "archivo": "especificaciones/G3603344.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC419218",
+        "nombre": "Magic Garden AQ",
+        "archivo": "especificaciones/CC419218.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC339518",
+        "nombre": "Mandarin Zeste",
+        "archivo": "especificaciones/CC339518.pdf",
+        "densidad": "0,850 - 0,890 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC701318",
+        "nombre": "Mango Plus",
+        "archivo": "especificaciones/CC701318.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC800318",
+        "nombre": "Manzana Canela AQ",
+        "archivo": "especificaciones/CC800318.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC560318",
+        "nombre": "Manzana Deliciosa AQ",
+        "archivo": "especificaciones/AC560318.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C5630918",
+        "nombre": "Maria Cher",
+        "archivo": "especificaciones/C5630918.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC877218",
+        "nombre": "Marine Fresh AQ270",
+        "archivo": "especificaciones/CC877218.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC619618",
+        "nombre": "Marine Sawgrass",
+        "archivo": "especificaciones/CC619618.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C8561918",
+        "nombre": "Marsala AQ550",
+        "archivo": "especificaciones/C8561918.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC633018",
+        "nombre": "Marvellous Forest",
+        "archivo": "especificaciones/AC633018.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC714318",
+        "nombre": "Mediterranean Journey",
+        "archivo": "especificaciones/CC714318.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC561618",
+        "nombre": "Melon",
+        "archivo": "especificaciones/CC561618.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC382818",
+        "nombre": "Melon Uva Q",
+        "archivo": "especificaciones/CC382818.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC574418",
+        "nombre": "Men Q",
+        "archivo": "especificaciones/CC574418.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC677918",
+        "nombre": "Menta Chocolate AQ270",
+        "archivo": "especificaciones/AC677918.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC787618",
+        "nombre": "Meridiano",
+        "archivo": "especificaciones/CC787618.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC468518",
+        "nombre": "Milk Chocolate Q",
+        "archivo": "especificaciones/CC468518.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC763418",
+        "nombre": "Mint Energy",
+        "archivo": "especificaciones/CC763418.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC499218",
+        "nombre": "Monoi",
+        "archivo": "especificaciones/AC499218.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC608518",
+        "nombre": "Moulie II",
+        "archivo": "especificaciones/AC608518.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G1246044",
+        "nombre": "Negroni AQ550",
+        "archivo": "especificaciones/G1246044.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G9230944",
+        "nombre": "Negroni C400",
+        "archivo": "especificaciones/G9230944.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC848218",
+        "nombre": "New Leather",
+        "archivo": "especificaciones/CC848218.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C1143518",
+        "nombre": "Ocean Drift Wood",
+        "archivo": "especificaciones/C1143518.pdf",
+        "densidad": "0,990 - 1,030 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2452544",
+        "nombre": "Ocean Drift Wood C400",
+        "archivo": "especificaciones/G2452544.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC473618",
+        "nombre": "Oleander Sage Q",
+        "archivo": "especificaciones/CC473618.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC480318",
+        "nombre": "Opaline",
+        "archivo": "especificaciones/AC480318.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC566218",
+        "nombre": "Optimist",
+        "archivo": "especificaciones/CC566218.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "I6616718",
+        "nombre": "Orange Verte",
+        "archivo": "especificaciones/I6616718.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C5523218",
+        "nombre": "Orchidee Blance AQ270",
+        "archivo": "especificaciones/C5523218.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C7076418",
+        "nombre": "Orient Express AQ270 2017",
+        "archivo": "especificaciones/C7076418.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC623518",
+        "nombre": "Oudh Aura",
+        "archivo": "especificaciones/CC623518.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC716618",
+        "nombre": "Patchouli",
+        "archivo": "especificaciones/CC716618.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC409918",
+        "nombre": "Patisserie",
+        "archivo": "especificaciones/CC409918.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G5615644",
+        "nombre": "Paul 6 II C400",
+        "archivo": "especificaciones/G5615644.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G6264418",
+        "nombre": "Paul Care",
+        "archivo": "especificaciones/G6264418.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC433818",
+        "nombre": "Peace Of Mind AQ",
+        "archivo": "especificaciones/CC433818.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC973418",
+        "nombre": "Peach Mango AQ550 2017",
+        "archivo": "especificaciones/CC973418.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC174818",
+        "nombre": "Peppermint Latte",
+        "archivo": "especificaciones/CC174818.pdf",
+        "densidad": "0,965 - 1,005 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "R8285918",
+        "nombre": "Perfect Day II AQ",
+        "archivo": "especificaciones/R8285918.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "C0875918",
+        "nombre": "Pink Dragonfruit AQ270",
+        "archivo": "especificaciones/C0875918.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C3624718",
+        "nombre": "Pizza",
+        "archivo": "especificaciones/C3624718.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC480618",
+        "nombre": "Piña Colada",
+        "archivo": "especificaciones/AC480618.pdf",
+        "densidad": "1,040 - 1,080 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G5819944",
+        "nombre": "Platinus C400",
+        "archivo": "especificaciones/G5819944.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G7159419",
+        "nombre": "Porsche Sproty Cuir",
+        "archivo": "especificaciones/G7159419.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC878718",
+        "nombre": "Pure Sunshine AQ270",
+        "archivo": "especificaciones/CC878718.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC483218",
+        "nombre": "Rainshower Q",
+        "archivo": "especificaciones/CC483218.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC786618",
+        "nombre": "Renaissance II",
+        "archivo": "especificaciones/CC786618.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC757618",
+        "nombre": "Riccone 2",
+        "archivo": "especificaciones/CC757618.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G9541355",
+        "nombre": "Rosa Nera",
+        "archivo": "especificaciones/G9541355.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC295218",
+        "nombre": "Ruby Grande Q",
+        "archivo": "especificaciones/CC295218.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "I4416818",
+        "nombre": "Sagay",
+        "archivo": "especificaciones/I4416818.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G6686644",
+        "nombre": "Sandalwood Cedar C400",
+        "archivo": "especificaciones/G6686644.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G3016944",
+        "nombre": "Sandalwood Gold",
+        "archivo": "especificaciones/G3016944.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G0759144",
+        "nombre": "Sandía",
+        "archivo": "especificaciones/G0759144.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "Z5924418",
+        "nombre": "Santal Bejara AQ570",
+        "archivo": "especificaciones/Z5924418.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G6475644",
+        "nombre": "Santal Breeze",
+        "archivo": "especificaciones/G6475644.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC917818",
+        "nombre": "Scalpers",
+        "archivo": "especificaciones/CC917818.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC997318",
+        "nombre": "Sensie AQ550 2017",
+        "archivo": "especificaciones/CC997318.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC427318",
+        "nombre": "Sensual Wood AQ",
+        "archivo": "especificaciones/CC427318.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC297218",
+        "nombre": "So Pink Q",
+        "archivo": "especificaciones/CC297218.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "R5864218",
+        "nombre": "Soft Veil Q LC",
+        "archivo": "especificaciones/R5864218.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G8987244",
+        "nombre": "Softys Clarity",
+        "archivo": "especificaciones/G8987244.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G8088955",
+        "nombre": "South in Blue",
+        "archivo": "especificaciones/G8088955.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G1067044",
+        "nombre": "South Wetlands",
+        "archivo": "especificaciones/G1067044.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2541644",
+        "nombre": "South Woods",
+        "archivo": "especificaciones/G2541644.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC349118",
+        "nombre": "Spa Cuatro Q",
+        "archivo": "especificaciones/CC349118.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G1541944",
+        "nombre": "Sparkling Citrus",
+        "archivo": "especificaciones/G1541944.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC905618",
+        "nombre": "Sparkling Lime AQ270",
+        "archivo": "especificaciones/CC905618.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC650018",
+        "nombre": "Street AQ550 II",
+        "archivo": "especificaciones/AC650018.pdf",
+        "densidad": "0,990 - 1,030 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "V5429518",
+        "nombre": "Suden Encantado",
+        "archivo": "especificaciones/V5429518.pdf",
+        "densidad": "1,000 - 1,040 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C3130118",
+        "nombre": "Summer Blossom AQ270 2017",
+        "archivo": "especificaciones/C3130118.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC428718",
+        "nombre": "Sweet Cinnamon",
+        "archivo": "especificaciones/CC428718.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C9751218",
+        "nombre": "Tahiti AQ550 2017",
+        "archivo": "especificaciones/C9751218.pdf",
+        "densidad": "0,990 - 1,030 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C2002118",
+        "nombre": "Teakwood AQ550 2017",
+        "archivo": "especificaciones/C2002118.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G4179644",
+        "nombre": "Terra",
+        "archivo": "especificaciones/G4179644.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC461518",
+        "nombre": "The Vert Q",
+        "archivo": "especificaciones/CC461518.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC675518",
+        "nombre": "Timber Saldalwood",
+        "archivo": "especificaciones/CC675518.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G0797144",
+        "nombre": "Tiramisu AQ550",
+        "archivo": "especificaciones/G0797144.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC750218",
+        "nombre": "Touche",
+        "archivo": "especificaciones/CC750218.pdf",
+        "densidad": "0,850 - 0,890 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "C0623118",
+        "nombre": "Tramontina",
+        "archivo": "especificaciones/C0623118.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC331218",
+        "nombre": "Tropical Coco",
+        "archivo": "especificaciones/CC331218.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "AC424618",
+        "nombre": "Tutti-Frutti SR",
+        "archivo": "especificaciones/AC424618.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "W2498918",
+        "nombre": "Uva AQ 370 III",
+        "archivo": "especificaciones/W2498918.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC382918",
+        "nombre": "Uva Fuerte Q",
+        "archivo": "especificaciones/CC382918.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC876918",
+        "nombre": "Vainilla Delicious AQ270 2017",
+        "archivo": "especificaciones/CC876918.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "T1316818",
+        "nombre": "Vainilla Mint",
+        "archivo": "especificaciones/T1316818.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC856518",
+        "nombre": "Verbena",
+        "archivo": "especificaciones/CC856518.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC501918",
+        "nombre": "Verbena & Mandarina",
+        "archivo": "especificaciones/CC501918.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2241044",
+        "nombre": "Verbena & Mandarina II",
+        "archivo": "especificaciones/G2241044.pdf",
+        "densidad": "1,000 - 1,040 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC747418",
+        "nombre": "Verbena Provence 2",
+        "archivo": "especificaciones/CC747418.pdf",
+        "densidad": "0,840 - 0,880 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC499718",
+        "nombre": "Verbena Tea",
+        "archivo": "especificaciones/CC499718.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "I3874618",
+        "nombre": "Verveinie",
+        "archivo": "especificaciones/I3874618.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G5745144",
+        "nombre": "Volvo",
+        "archivo": "especificaciones/G5745144.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC896318",
+        "nombre": "Waffle Cone AQ",
+        "archivo": "especificaciones/CC896318.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G7377044",
+        "nombre": "Waves & Wind UTK",
+        "archivo": "especificaciones/G7377044.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC794718",
+        "nombre": "Whiskey Tobacco",
+        "archivo": "especificaciones/CC794718.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC351518",
+        "nombre": "White Citrus",
+        "archivo": "especificaciones/CC351518.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC881018",
+        "nombre": "White Tea and Fig AQ270",
+        "archivo": "especificaciones/CC881018.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC475018",
+        "nombre": "White Tea Fusion Q",
+        "archivo": "especificaciones/CC475018.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "V8180418",
+        "nombre": "White Tea y Bergamot",
+        "archivo": "especificaciones/V8180418.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC385518",
+        "nombre": "White Woods",
+        "archivo": "especificaciones/CC385518.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC815718",
+        "nombre": "Wild Blackberry",
+        "archivo": "especificaciones/CC815718.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC584318",
+        "nombre": "Wild Fig & Cassis",
+        "archivo": "especificaciones/CC584318.pdf",
+        "densidad": "0,860 - 0,900 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G0468544",
+        "nombre": "Wild Madagastar Vainilla C400",
+        "archivo": "especificaciones/G0468544.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC873518",
+        "nombre": "Woodlands AQ270 2017",
+        "archivo": "especificaciones/CC873518.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    }
+]
