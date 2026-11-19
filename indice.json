@@ -900,6 +900,11 @@
         "archivo": "pdfs/C0875918.pdf"
     },
     {
+        "codigo": "CC284218",
+        "nombre": "Pink Grapefruit AQ",
+        "archivo": "pdfs/CC284218.pdf"
+    },
+    {
         "codigo": "C3624718",
         "nombre": "Pizza",
         "archivo": "pdfs/C3624718.pdf"
@@ -948,6 +953,11 @@
         "codigo": "G5712344",
         "nombre": "Rosa Tabaco",
         "archivo": "pdfs/G5712344.pdf"
+    },
+    {
+        "codigo": "G8355644",
+        "nombre": "Rosso Nobile",
+        "archivo": "pdfs/G8355644.pdf"
     },
     {
         "codigo": "CC295218",
@@ -1033,6 +1043,11 @@
         "codigo": "G1067044",
         "nombre": "South Wetlands",
         "archivo": "pdfs/G1067044.pdf"
+    },
+    {
+        "codigo": "G2541644",
+        "nombre": "South Woods",
+        "archivo": "pdfs/G2541644.pdf"
     },
     {
         "codigo": "CC349118",
@@ -1158,6 +1173,11 @@
         "codigo": "T1316818",
         "nombre": "Vainilla Mint",
         "archivo": "pdfs/T1316818.pdf"
+    },
+    {
+        "codigo": "G8122644",
+        "nombre": "Vanilla Garden",
+        "archivo": "pdfs/G8122644.pdf"
     },
     {
         "codigo": "P9860718",
