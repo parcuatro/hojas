@@ -119,6 +119,13 @@
         "vida_util": "24 meses"
     },
     {
+        "codigo": "I0163318",
+        "nombre": "Black Cherry Merlot",
+        "archivo": "especificaciones/I0163318.pdf",
+        "densidad": "0,870 - 0,910 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "G6409044",
         "nombre": "Black Tea Fig",
         "archivo": "especificaciones/G6409044.pdf",
@@ -257,6 +264,13 @@
         "archivo": "especificaciones/G7567744.pdf",
         "densidad": "0,980 - 1,020 g/cc",
         "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC376918",
+        "nombre": "Chocolate Hazelnut",
+        "archivo": "especificaciones/CC376918.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "18 meses"
     },
     {
         "codigo": "G7860344",
@@ -399,6 +413,13 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "G4572244",
+        "nombre": "Cypress Ball",
+        "archivo": "especificaciones/G4572244.pdf",
+        "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "G5412544",
         "nombre": "Cítricos & Albahaca",
         "archivo": "especificaciones/G5412544.pdf",
@@ -410,6 +431,13 @@
         "nombre": "Dream AQ270",
         "archivo": "especificaciones/C5448718.pdf",
         "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "T8211018",
+        "nombre": "DS AQ550",
+        "archivo": "especificaciones/T8211018.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
         "vida_util": "18 meses"
     },
     {
@@ -453,6 +481,13 @@
         "archivo": "especificaciones/Z6183718.pdf",
         "densidad": "0,970 - 1,010 g/cc",
         "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G7587044",
+        "nombre": "Extreme Air",
+        "archivo": "especificaciones/G7587044.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "18 meses"
     },
     {
         "codigo": "CC105818",
@@ -620,6 +655,13 @@
         "nombre": "Honey Suckley Jazmin AQ",
         "archivo": "especificaciones/CC408818.pdf",
         "densidad": "0,890 - 0,930 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC977618",
+        "nombre": "Hotel W AQ550 2017",
+        "archivo": "especificaciones/CC977618.pdf",
+        "densidad": "1,030 - 1,070 g/cc",
         "vida_util": "18 meses"
     },
     {
@@ -803,6 +845,13 @@
         "archivo": "especificaciones/CC419218.pdf",
         "densidad": "0,940 - 0,980 g/cc",
         "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G8940444",
+        "nombre": "Magic Rainbow Air",
+        "archivo": "especificaciones/G8940444.pdf",
+        "densidad": "1,000 - 1,040 g/cc",
+        "vida_util": "24 meses"
     },
     {
         "codigo": "CC339518",
@@ -1022,6 +1071,13 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "CC847118",
+        "nombre": "Pan Tostado",
+        "archivo": "especificaciones/CC847118.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
         "codigo": "CC716618",
         "nombre": "Patchouli",
         "archivo": "especificaciones/CC716618.pdf",
@@ -1082,6 +1138,13 @@
         "nombre": "Pink Dragonfruit AQ270",
         "archivo": "especificaciones/C0875918.pdf",
         "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC284218",
+        "nombre": "Pink Grapefruit AQ",
+        "archivo": "especificaciones/CC284218.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
         "vida_util": "18 meses"
     },
     {
@@ -1393,6 +1456,13 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "CC181818",
+        "nombre": "Vainilla Cedarwood Sage",
+        "archivo": "especificaciones/CC181818.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
         "codigo": "CC876918",
         "nombre": "Vainilla Delicious AQ270 2017",
         "archivo": "especificaciones/CC876918.pdf",
@@ -1467,6 +1537,13 @@
         "nombre": "Waves & Wind UTK",
         "archivo": "especificaciones/G7377044.pdf",
         "densidad": "0,950 - 0,990 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "Z9009418",
+        "nombre": "Way House II AQ550",
+        "archivo": "especificaciones/Z9009418.pdf",
+        "densidad": "0,890 - 0,930 g/cc",
         "vida_util": "24 meses"
     },
     {
