@@ -1,6 +1,34 @@
 import csv
 import json
 import os
+import re
+import subprocess
+
+
+GS_BIN = r"C:\Program Files\gs\gs10.05.1\bin\gswin64c.exe"
+
+
+def extract_spec_meta(pdf_path):
+    """Extrae densidad y vida útil de una ficha de especificaciones (solo para PDFs nuevos)."""
+    if not os.path.isfile(GS_BIN):
+        return {}
+    try:
+        res = subprocess.run(
+            [GS_BIN, "-q", "-dNOPAUSE", "-dBATCH", "-sDEVICE=txtwrite",
+             "-dFirstPage=1", "-dLastPage=1", "-sOutputFile=-", pdf_path],
+            capture_output=True,
+        )
+    except Exception:
+        return {}
+    text = res.stdout.decode("utf-8", errors="replace")
+    meta = {}
+    d = re.search(r"Densidad\s*\([^\)]+\)\s+([\d,]+)\s+([\d,]+)", text)
+    if d:
+        meta["densidad"] = f"{d.group(1).strip()} - {d.group(2).strip()} g/cc"
+    v = re.search(r"Vida útil\s*:\s*([^\r\n]+)", text)
+    if v:
+        meta["vida_util"] = v.group(1).strip()
+    return meta
 
 
 def load_existing_meta(json_file):
@@ -59,6 +87,8 @@ def main():
                     "archivo": spec_archivo,
                 }
                 meta = existing_spec_meta.get(codigo)
+                if not meta:
+                    meta = extract_spec_meta(spec_archivo)
                 if meta:
                     spec_item.update(meta)
                 spec_data.append(spec_item)

@@ -112,6 +112,13 @@
         "vida_util": "12 meses"
     },
     {
+        "codigo": "G1916144",
+        "nombre": "Bergamota & Cashmeran C400",
+        "archivo": "especificaciones/G1916144.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "G6420244",
         "nombre": "Bergamota Cashmeran",
         "archivo": "especificaciones/G6420244.pdf",
@@ -455,6 +462,13 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "G3461444",
+        "nombre": "Elegance Peony & Violet Air",
+        "archivo": "especificaciones/G3461444.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "G6941944",
         "nombre": "Energize Air CR",
         "archivo": "especificaciones/G6941944.pdf",
@@ -502,6 +516,13 @@
         "archivo": "especificaciones/G5106744.pdf",
         "densidad": "0,840 - 0,880 g/cc",
         "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC227718",
+        "nombre": "For Her",
+        "archivo": "especificaciones/CC227718.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "18 meses"
     },
     {
         "codigo": "CC118118",
@@ -644,6 +665,13 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "I1139118",
+        "nombre": "Hojas de higo",
+        "archivo": "especificaciones/I1139118.pdf",
+        "densidad": "1,000 - 1,040 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "CC283418",
         "nombre": "Holiday",
         "archivo": "especificaciones/CC283418.pdf",
@@ -656,6 +684,13 @@
         "archivo": "especificaciones/CC408818.pdf",
         "densidad": "0,890 - 0,930 g/cc",
         "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G9412644",
+        "nombre": "Hotel SH",
+        "archivo": "especificaciones/G9412644.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
     },
     {
         "codigo": "CC977618",
@@ -679,6 +714,13 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "G9748244",
+        "nombre": "Infinity Amber Air",
+        "archivo": "especificaciones/G9748244.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "G7799144",
         "nombre": "Ipanema C400",
         "archivo": "especificaciones/G7799144.pdf",
@@ -698,6 +740,13 @@
         "archivo": "especificaciones/CC384718.pdf",
         "densidad": "0,950 - 0,990 g/cc",
         "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G6209744",
+        "nombre": "Itau",
+        "archivo": "especificaciones/G6209744.pdf",
+        "densidad": "0,940 - 0,980 g/cc",
+        "vida_util": "24 meses"
     },
     {
         "codigo": "CC473018",
@@ -798,6 +847,27 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "G8705344",
+        "nombre": "Lemonroom C400",
+        "archivo": "especificaciones/G8705344.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2911555",
+        "nombre": "Les Terrasses de Mane",
+        "archivo": "especificaciones/G2911555.pdf",
+        "densidad": "0,980 - 1,020 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "CC755218",
+        "nombre": "Lime Blossom",
+        "archivo": "especificaciones/CC755218.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "12 meses"
+    },
+    {
         "codigo": "CC185518",
         "nombre": "Limon Verbena",
         "archivo": "especificaciones/CC185518.pdf",
@@ -826,11 +896,32 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "CC218718",
+        "nombre": "Lounge Cherry Blossom",
+        "archivo": "especificaciones/CC218718.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G3007344",
+        "nombre": "Loving Me Air CR",
+        "archivo": "especificaciones/G3007344.pdf",
+        "densidad": "0,970 - 1,010 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "CC971318",
         "nombre": "Luisa AQ550 2017",
         "archivo": "especificaciones/CC971318.pdf",
         "densidad": "0,960 - 1,000 g/cc",
         "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G1300544",
+        "nombre": "Luna Negra NEB",
+        "archivo": "especificaciones/G1300544.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "24 meses"
     },
     {
         "codigo": "G3603344",
@@ -858,6 +949,13 @@
         "nombre": "Mandarin Zeste",
         "archivo": "especificaciones/CC339518.pdf",
         "densidad": "0,850 - 0,890 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G7022844",
+        "nombre": "Mandarin Zeste EC",
+        "archivo": "especificaciones/G7022844.pdf",
+        "densidad": "1,000 - 1,040 g/cc",
         "vida_util": "18 meses"
     },
     {
@@ -970,6 +1068,13 @@
         "nombre": "Mint Energy",
         "archivo": "especificaciones/CC763418.pdf",
         "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "CC354118",
+        "nombre": "MNG",
+        "archivo": "especificaciones/CC354118.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
         "vida_util": "18 meses"
     },
     {
@@ -1211,6 +1316,20 @@
         "vida_util": "24 meses"
     },
     {
+        "codigo": "G5712344",
+        "nombre": "Rosa Tabaco",
+        "archivo": "especificaciones/G5712344.pdf",
+        "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G8355644",
+        "nombre": "Rosso Nobile",
+        "archivo": "especificaciones/G8355644.pdf",
+        "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "CC295218",
         "nombre": "Ruby Grande Q",
         "archivo": "especificaciones/CC295218.pdf",
@@ -1225,6 +1344,13 @@
         "vida_util": "24 meses"
     },
     {
+        "codigo": "G0286744",
+        "nombre": "Sandal M",
+        "archivo": "especificaciones/G0286744.pdf",
+        "densidad": "0,960 - 1,000 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "G6686644",
         "nombre": "Sandalwood Cedar C400",
         "archivo": "especificaciones/G6686644.pdf",
@@ -1236,6 +1362,13 @@
         "nombre": "Sandalwood Gold",
         "archivo": "especificaciones/G3016944.pdf",
         "densidad": "0,920 - 0,960 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "G2674544",
+        "nombre": "Sandalwood Gold C400",
+        "archivo": "especificaciones/G2674544.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
         "vida_util": "24 meses"
     },
     {
@@ -1372,6 +1505,20 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "Z6418318",
+        "nombre": "Sweet Cranberry Rose AQ270",
+        "archivo": "especificaciones/Z6418318.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "G2335044",
+        "nombre": "Sweet Cranberry Rose C400",
+        "archivo": "especificaciones/G2335044.pdf",
+        "densidad": "0,900 - 0,940 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "C9751218",
         "nombre": "Tahiti AQ550 2017",
         "archivo": "especificaciones/C9751218.pdf",
@@ -1477,6 +1624,20 @@
         "vida_util": "18 meses"
     },
     {
+        "codigo": "G8122644",
+        "nombre": "Vanilla Garden",
+        "archivo": "especificaciones/G8122644.pdf",
+        "densidad": "1,010 - 1,050 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
+        "codigo": "P9860718",
+        "nombre": "Velvet Peony Goody",
+        "archivo": "especificaciones/P9860718.pdf",
+        "densidad": "0,930 - 0,970 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "CC856518",
         "nombre": "Verbena",
         "archivo": "especificaciones/CC856518.pdf",
@@ -1558,6 +1719,13 @@
         "nombre": "White Citrus",
         "archivo": "especificaciones/CC351518.pdf",
         "densidad": "0,910 - 0,950 g/cc",
+        "vida_util": "18 meses"
+    },
+    {
+        "codigo": "Z9548018",
+        "nombre": "White Romance AQ270",
+        "archivo": "especificaciones/Z9548018.pdf",
+        "densidad": "0,880 - 0,920 g/cc",
         "vida_util": "18 meses"
     },
     {
