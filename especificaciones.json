@@ -126,6 +126,13 @@
         "vida_util": "24 meses"
     },
     {
+        "codigo": "G8780144",
+        "nombre": "Biscoff Cookies",
+        "archivo": "especificaciones/G8780144.pdf",
+        "densidad": "1,000 - 1,040 g/cc",
+        "vida_util": "24 meses"
+    },
+    {
         "codigo": "I0163318",
         "nombre": "Black Cherry Merlot",
         "archivo": "especificaciones/I0163318.pdf",
